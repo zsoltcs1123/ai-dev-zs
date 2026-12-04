@@ -22,6 +22,7 @@ Standalone skills only. Bundle-owned skills (e.g. `wiki` in [llm-wiki](../bundle
 | [project-vision](./project-vision/SKILL.md) | Produces the vision document for a project through guided conversation | | |
 | [quick-summarize](./quick-summarize/SKILL.md) | Distills any text into a brief, high-signal summary without full structure | | |
 | [review-skill](./review-skill/SKILL.md) | Reviews Agent Skills for spec conformance, usability, token efficiency, and scope | | |
+| [solution-review](./solution-review/SKILL.md) | Problem–solution review of a proposed change (code or design doc): infer problem with confidence, judge approach adequacy, simplification, alternatives, edge cases. /solution-review. | | |
 | [style-gdocs](./style-gdocs/SKILL.md) | Applies Google developer documentation style to chat replies and written docs (manual invoke only) | | |
 | [summarize](./summarize/SKILL.md) | Summarizes articles, blog posts, papers, or any text into a structured, scannable format | | |
 | [tighten](./tighten/SKILL.md) | Tightens existing prose: cut redundancy and fat, keep every important fact. Chat or file. | | |
