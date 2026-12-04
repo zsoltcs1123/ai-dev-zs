@@ -11,6 +11,7 @@ Standalone skills only. Bundle-owned skills (e.g. `wiki` in [llm-wiki](../bundle
 | [citations](./citations/SKILL.md) | Pull concrete cited sources from input text (papers, URLs, DOIs, standards) | | |
 | [code-review](./code-review/SKILL.md) | Reviews code changes against code quality, conventions, principles, security, testing, and spec conformance | | |
 | [code-review-hub](./code-review-hub/SKILL.md) | Multi-dimension code review in one slash command. Maps intent to dimensions, resolves the target without guessing, runs one subagent per dimension, merges one report. Dimensions: implementation, intent, conformance, security, testing, simplicity, structure. | | |
+| [consolidate](./consolidate/SKILL.md) | One canonical home per fact across markdown; cut redundancy, reorder for logic. Single file, list, or folder (recursive `.md`). /consolidate. | | |
 | [fix-code](./fix-code/SKILL.md) | Fix an explicit issue list from chat or a file; verify each item, interactive or batch | | |
 | [structural-review](./structural-review/SKILL.md) | Reviews code organization — layout, naming, responsibilities, dependencies, surface, and structural oddities | | |
 | [delivery](./delivery/SKILL.md) | Deliver an approved plan in an isolated git worktree or the main checkout. Repo facts cached in a durable markdown note outside the repo. | | |

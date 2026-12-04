@@ -34,7 +34,7 @@ When git applies: `origin/HEAD`, then `main`, then `master`.
 
 ## Large code scope
 
-When more than 20 files are in scope, ask for full review vs a focus area before a deep read. If the user narrows scope, update the brief to those paths only.
+When more than 50 files are in scope, ask for full review vs a focus area before a deep read. If the user narrows scope, update the brief to those paths only.
 
 ## Context (required when discoverable)
 
